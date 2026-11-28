@@ -1,0 +1,631 @@
+
+/* =================================
+   JAVA LOGIC VIEWER - LIGHT THEME
+================================= */
+
+.java-viewer {
+  width: 100%;
+  color: #172033;
+  animation: javaFade 0.3s ease;
+}
+
+@keyframes javaFade {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero */
+
+.java-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 35px;
+  margin-bottom: 22px;
+  border: 1px solid #ffe1ca;
+  border-radius: 19px;
+  background: linear-gradient(120deg, #fff0e5, #fff8f1);
+}
+
+.java-eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: #e87524;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.java-hero h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.java-hero h1 svg {
+  color: #e87524;
+}
+
+.java-hero p {
+  max-width: 570px;
+  margin: 0;
+  color: #778196;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.java-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 85px;
+  height: 85px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #e87524;
+}
+
+/* Concept Banner */
+
+.java-concept-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px 20px;
+  margin-bottom: 30px;
+  border: 1px solid #f4dfbd;
+  border-radius: 13px;
+  background: #fffaf0;
+  color: #b7791f;
+}
+
+.java-concept-banner > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.java-concept-banner strong {
+  display: block;
+  color: #76501b;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.java-concept-banner p {
+  margin: 0;
+  color: #8c7756;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Section Heading */
+
+.java-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.java-section-heading h2 {
+  margin: 0 0 5px;
+  color: #172033;
+  font-size: 19px;
+}
+
+.java-section-heading p {
+  margin: 0;
+  color: #8992a3;
+  font-size: 12px;
+}
+
+.java-section-heading > span {
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: #fff0e5;
+  color: #d9691d;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* Example Cards */
+
+.java-example-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.java-example-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid #e9ecf2;
+  border-radius: 15px;
+  background: #ffffff;
+  color: #172033;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.java-example-card:hover {
+  transform: translateY(-3px);
+  border-color: #f2b58c;
+  box-shadow: 0 8px 20px rgba(35, 45, 65, 0.06);
+}
+
+.java-example-active {
+  border: 2px solid #e87524;
+  background: #fffaf6;
+}
+
+.java-example-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  margin-bottom: 13px;
+  border-radius: 12px;
+  background: #fff0e5;
+  color: #e87524;
+}
+
+.java-example-card:nth-child(2) .java-example-icon {
+  background: #e8f7ef;
+  color: #239b62;
+}
+
+.java-example-card:nth-child(3) .java-example-icon {
+  background: #edf1ff;
+  color: #526ed8;
+}
+
+.java-example-card:nth-child(4) .java-example-icon {
+  background: #f2eaff;
+  color: #925bd3;
+}
+
+.java-example-card h3 {
+  margin: 0 0 5px;
+  color: #172033;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.java-example-card p {
+  margin: 0 0 15px;
+  color: #8992a3;
+  font-size: 11px;
+}
+
+.java-example-card > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  color: #e87524;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* Workspace */
+
+.java-workspace {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.java-workspace-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid #e9ecf2;
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+.java-selected-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 51px;
+  height: 51px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #fff0e5;
+  color: #e87524;
+}
+
+.java-workspace-heading h2 {
+  margin: 0 0 5px;
+  color: #172033;
+  font-size: 18px;
+}
+
+.java-workspace-heading p {
+  margin: 0;
+  color: #778196;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Concepts */
+
+.java-concept-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 17px;
+  border: 1px solid #e9ecf2;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.java-concept-tags > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #8992a3;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.java-concept-tags > span svg {
+  color: #e87524;
+}
+
+.java-concept-tags strong {
+  color: #526078;
+  font-size: 12px;
+}
+
+/* Code Panel */
+
+.java-code-panel {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 15px;
+  border: 1px solid #26344d;
+  background: #111827;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+
+.java-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #1c273a;
+  border-bottom: 1px solid #344157;
+  color: #e8edf5;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.java-panel-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.java-panel-heading > span {
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #344157;
+  color: #d9e2f1;
+  font-size: 10px;
+}
+
+.java-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #45c58a;
+}
+
+.java-code {
+  max-height: 550px;
+  overflow: auto;
+  margin: 0;
+  padding: 22px;
+  color: #d8e1ee;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+  line-height: 1.8;
+  tab-size: 4;
+  white-space: pre;
+}
+
+.java-code code {
+  font-family: inherit;
+}
+
+/* Execution Panel */
+
+.java-execution-panel {
+  padding: 22px;
+  border: 1px solid #e9ecf2;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.java-panel-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.java-panel-title > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.java-panel-title svg {
+  color: #e87524;
+}
+
+.java-panel-title h3 {
+  margin: 0;
+  color: #172033;
+  font-size: 16px;
+}
+
+.java-panel-title > span {
+  color: #8992a3;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.java-progress-track {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf0f4;
+}
+
+.java-progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: #e87524;
+  transition: width 0.3s ease;
+}
+
+.java-step-content {
+  min-height: 130px;
+  padding: 22px 0;
+}
+
+.java-step-number {
+  color: #e87524;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.java-step-content h3 {
+  margin: 10px 0;
+  color: #172033;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.java-step-content p {
+  margin: 0;
+  color: #8992a3;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Step Controls */
+
+.java-step-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f4;
+}
+
+.java-step-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 15px;
+  border: 1px solid #e7eaf0;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #536078;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.java-step-controls button:hover:not(:disabled) {
+  border-color: #e87524;
+  color: #e87524;
+}
+
+.java-step-controls button:last-child {
+  border-color: #e87524;
+  background: #e87524;
+  color: #ffffff;
+}
+
+.java-step-controls button:last-child:hover:not(:disabled) {
+  background: #cf6017;
+}
+
+.java-step-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Input and Output */
+
+.java-input-output {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.java-io-card {
+  padding: 19px;
+  border: 1px solid #e9ecf2;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.java-io-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: #526078;
+  font-size: 13px;
+}
+
+.java-io-card h3 svg {
+  color: #e87524;
+}
+
+.java-io-card p {
+  margin: 0;
+  color: #172033;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.java-output-card {
+  background: #f2fff7;
+  border-color: #d1eddb;
+}
+
+.java-output-card h3 svg {
+  color: #239b62;
+}
+
+/* Learning Note */
+
+.java-learning-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid #f4dfbd;
+  border-radius: 13px;
+  background: #fffaf0;
+}
+
+.java-learning-note > svg {
+  flex-shrink: 0;
+  color: #d99a2b;
+}
+
+.java-learning-note strong {
+  color: #76501b;
+  font-size: 12px;
+}
+
+.java-learning-note p {
+  margin: 6px 0 0;
+  color: #8c7756;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.java-demo-note {
+  margin: 0;
+  color: #929bad;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .java-example-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .java-hero {
+    padding: 23px;
+  }
+
+  .java-hero h1 {
+    font-size: 23px;
+  }
+
+  .java-hero-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .java-hero-icon svg {
+    width: 35px;
+  }
+
+  .java-example-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .java-example-card {
+    padding: 13px;
+  }
+
+  .java-input-output {
+    grid-template-columns: 1fr;
+  }
+
+  .java-step-controls button {
+    padding: 9px 10px;
+  }
+
+  .java-code {
+    font-size: 11px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 400px) {
+  .java-example-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .java-section-heading {
+    align-items: flex-start;
+  }
+
+  .java-hero-icon {
+    display: none;
+  }
+}
+
