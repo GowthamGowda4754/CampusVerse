@@ -9,7 +9,7 @@ import java.util.concurrent.atomic.AtomicLong;
 
 @RestController
 @RequestMapping("/api/canteen")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://campus-verse-omega.vercel.app"})
 public class CanteenController {
 
     private final AtomicLong orderCounter = new AtomicLong(1);

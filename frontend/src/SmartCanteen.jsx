@@ -1,7 +1,8 @@
+import API_BASE_URL from "./api";
 import { useEffect, useState } from "react";
 import "./SmartCanteen.css";
 
-const API_URL = "http://localhost:8080/api/canteen";
+const API_URL = `${API_BASE_URL}/api/canteen`;
 
 const defaultMenu = [
   { id: 1, name: "Veg Burger", category: "Snacks", price: 60, emoji: "🍔" },

@@ -6,7 +6,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 @RestController
 @RequestMapping("/api/classroom")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://campus-verse-omega.vercel.app"})
 public class ClassroomController {
 
     private final Map<String, Map<String, Object>> students =

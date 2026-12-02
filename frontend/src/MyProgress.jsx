@@ -1,3 +1,4 @@
+import API_BASE_URL from "./api";
 import { useEffect, useState } from "react";
 import {
   Trophy,
@@ -20,7 +21,7 @@ import {
 
 import "./MyProgress.css";
 
-const API_URL = "http://localhost:8080/api/progress";
+const API_URL = `${API_BASE_URL}/api/progress`;
 
 const campusModules = [
   {

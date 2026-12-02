@@ -1,3 +1,4 @@
+import API_BASE_URL from "./api";
 import { useEffect, useState } from "react";
 import {
   Users,
@@ -13,7 +14,7 @@ import {
 } from "lucide-react";
 import "./Administration.css";
 
-const API = "http://localhost:8080/api/administration";
+const API = `${API_BASE_URL}/api/administration`;
 
 export default function Administration() {
   const [activeTab, setActiveTab] = useState("Overview");

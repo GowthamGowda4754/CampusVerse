@@ -6,7 +6,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 @RestController
 @RequestMapping("/api/administration")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://campus-verse-omega.vercel.app"})
 public class AdministrationController {
 
     private final List<Map<String, Object>> students = new ArrayList<>();

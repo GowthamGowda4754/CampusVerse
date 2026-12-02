@@ -5,7 +5,7 @@ import java.util.*;
 
 @RestController
 @RequestMapping("/api/progress")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://campus-verse-omega.vercel.app"})
 public class ProgressController {
 
     private Map<String, Object> progress = createEmptyProgress();

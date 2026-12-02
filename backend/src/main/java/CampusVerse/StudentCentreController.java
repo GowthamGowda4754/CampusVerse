@@ -6,7 +6,7 @@ import java.util.*;
 
 @RestController
 @RequestMapping("/api/student-centre")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://campus-verse-omega.vercel.app"})
 public class StudentCentreController {
 
     private final List<Map<String, Object>> clubs = new ArrayList<>();

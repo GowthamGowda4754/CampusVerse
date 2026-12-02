@@ -1,3 +1,4 @@
+import API_BASE_URL from "./api";
 import { useState, useEffect } from "react";
 import {
   LayoutDashboard,
@@ -466,7 +467,7 @@ function StatCard({ icon: Icon, label, value, note, color }) {
 // ===================================
 
 function SmartParking() {
-  const API_URL = "http://localhost:8080/api/parking";
+  const API_URL = `${API_BASE_URL}/api/parking`;
 
   const [slots, setSlots] = useState([]);
   const [vehicleNumber, setVehicleNumber] = useState("");

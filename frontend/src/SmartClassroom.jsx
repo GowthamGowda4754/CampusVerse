@@ -1,3 +1,4 @@
+import API_BASE_URL from "./api";
 import { useEffect, useState } from "react";
 import {
   GraduationCap,
@@ -12,7 +13,7 @@ import {
 } from "lucide-react";
 import "./SmartClassroom.css";
 
-const API_URL = "http://localhost:8080/api/classroom";
+const API_URL = `${API_BASE_URL}/api/classroom`;
 
 export default function SmartClassroom() {
   const [students, setStudents] = useState([]);

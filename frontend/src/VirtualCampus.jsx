@@ -1,3 +1,4 @@
+import API_BASE_URL from "./api";
 import { useEffect, useState } from "react";
 import {
   Building2,
@@ -11,7 +12,7 @@ import {
 } from "lucide-react";
 import "./VirtualCampus.css";
 
-const API_URL = "http://localhost:8080/api/virtual-campus";
+const API_URL = `${API_BASE_URL}/api/virtual-campus`;
 
 const buildingIcons = {
   parking: Car,
